@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="100" y1="25" x2="690" y2="470" gradientUnits="userSpaceOnUse"><stop stop-color="#f6f4ef"/><stop offset="1" stop-color="#e5e3dd"/></linearGradient>
+    <linearGradient id="rod" x1="372" y1="98" x2="426" y2="398" gradientUnits="userSpaceOnUse"><stop stop-color="#f9f8f2"/><stop offset=".25" stop-color="#a8aeaa"/><stop offset=".55" stop-color="#606762"/><stop offset=".83" stop-color="#d9dad4"/><stop offset="1" stop-color="#767c77"/></linearGradient>
+    <linearGradient id="base" x1="325" y1="229" x2="479" y2="359" gradientUnits="userSpaceOnUse"><stop stop-color="#333a36"/><stop offset=".43" stop-color="#69716b"/><stop offset="1" stop-color="#252c28"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h800v500H0z"/><circle cx="643" cy="109" r="112" fill="#fff" fill-opacity=".28"/><path d="M0 399h800v101H0z" fill="#dfddd6"/><ellipse cx="400" cy="405" rx="127" ry="17" fill="#323935" fill-opacity=".16"/>
+  <path d="M377 104h47v220h-47z" fill="url(#rod)" stroke="#6d736e" stroke-width="2"/><path d="M366 90h70l18 21-17 25h-72l-18-25 19-21Z" fill="#454d48" stroke="#29302c" stroke-width="2"/><circle cx="401" cy="108" r="12" fill="#c9ccc6" stroke="#555d57" stroke-width="4"/>
+  <path d="M350 229h103v126H350z" rx="11" fill="url(#base)" stroke="#323a35" stroke-width="3"/><path d="M357 245h90m-90 17h90m-90 17h90m-90 17h90m-90 17h90" stroke="#c6c9c1" stroke-opacity=".7" stroke-width="4"/>
+  <path d="M344 225c0-18 26-33 58-33s58 15 58 33v18c0 19-26 34-58 34s-58-15-58-34v-18Z" fill="none" stroke="#9ea49e" stroke-width="7"/><path d="M349 273c0-18 24-31 53-31s53 13 53 31m-106 0c0 18 24 31 53 31s53-13 53-31m-106 31c0 18 24 31 53 31s53-13 53-31" fill="none" stroke="#bcc0b9" stroke-width="6"/>
+  <path d="M362 346h77v25h-77z" fill="#8d938d" stroke="#444b46" stroke-width="2"/><path d="M371 371h60v25h-60z" fill="#444c47" stroke="#303733" stroke-width="2"/><path d="M340 401h122" stroke="#a34541" stroke-width="3" opacity=".8"/>
+</svg>
